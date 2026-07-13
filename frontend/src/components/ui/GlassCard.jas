@@ -1,0 +1,10 @@
+export default function GlassCard({ children }) {
+  return (
+    <div className="relative bg-white/10 backdrop-blur-2xl px-10 py-10 rounded-3xl shadow-2xl border border-white/20 max-w-xl w-full transition-all duration-300 hover:scale-[1.02]">
+
+      <div className="absolute inset-0 bg-white/10 blur-3xl rounded-3xl -z-10"></div>
+
+      {children}
+    </div>
+  )
+}
