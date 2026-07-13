@@ -101,6 +101,42 @@ Frontend runs at:
 http://localhost:5173
 ```
 
+## Screenshots
+
+### Login Page
+
+![Login](screenshots/login.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Project Creation
+
+![Project Creation](screenshots/NewProject.png)
+
+### Skill Match Recommendations
+
+![Recommendations](screenshots/recommendations.png)
+
+### Real-Time Chat
+
+![Chat](screenshots/chat.png)
+
+### Project-Details
+
+![Project Details](screenshots/projectDetails.png)
+
+### User Profile
+
+![Profile](screenshots/profile.png)
+
+### Blog
+
+![Blog](screenshots/Blog.png)
+
+
+
 ## Future Improvements
 
 - Email Notifications
